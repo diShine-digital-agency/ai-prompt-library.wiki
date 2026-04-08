@@ -97,7 +97,7 @@ Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 
 - 📦 **npm:** `npm install -g @dishine/prompt-library`
 - 🏠 **Repository:** [github.com/diShine-digital-agency/ai-prompt-library](https://github.com/diShine-digital-agency/ai-prompt-library)
-- 📖 **User Guide:** [GUIDE.md](../../GUIDE.md)
+- 📖 **User Guide:** [GUIDE.md](https://github.com/diShine-digital-agency/ai-prompt-library/blob/62ee96502f49e6d6703330b28415d321a5bf9b58/GUIDE.md)
 - 🔧 **Technical Docs:** [TECHNICAL.md](../../TECHNICAL.md)
 - 📋 **Functions Reference:** [FUNCTIONS.md](../../FUNCTIONS.md)
 - 📝 **Changelog:** [CHANGELOG.md](../../CHANGELOG.md)
