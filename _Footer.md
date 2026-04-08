@@ -2,7 +2,7 @@
 
 | Page | Description |
 |------|-------------|
-| [Home](en/Home.md) | Overview and introduction |
+| [Home](wiki/Home-%E2%80%90-ENG) | Overview and introduction |
 | [Getting Started](en/Getting-Started.md) | Installation, setup, and first steps |
 | [CLI Reference](en/CLI-Reference.md) | Complete command-line interface documentation |
 | [Prompt Workshop](en/Prompt-Workshop.md) | Browser-based interactive tool guide |
