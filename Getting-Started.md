@@ -9,11 +9,11 @@
 | Requirement | Details |
 |-------------|---------|
 | **Node.js** | 18 or later (for CLI and desktop builds) |
-| **npm dependencies** | **None** — zero external packages |
+| **npm dependencies** | **None**: zero external packages |
 | **Browser** | Any modern browser (for Prompt Workshop) |
 | **Disk space** | ~2 MB (the entire library) |
 
-> **Don't have Node.js?** Download it from [nodejs.org](https://nodejs.org/) — grab the LTS version. Or skip Node entirely and use the [browser-only option](#option-4-browser-only-no-nodejs-needed).
+> **Don't have Node.js?** Download it from [nodejs.org](https://nodejs.org/), grab the LTS version. Or skip Node entirely and use the [browser-only option](#option-4-browser-only-no-nodejs-needed).
 
 ---
 
