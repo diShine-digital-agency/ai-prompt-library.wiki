@@ -1,8 +1,8 @@
 # 📚 AI Prompt Library — Wiki
 
-> **82+ expert-level prompt engineering templates** with CLI, browser-based Prompt Workshop, and desktop apps — built for developers, writers, marketers, and AI practitioners.
+> **82+ expert-level prompt engineering templates** with CLI, browser-based Prompt Workshop, and desktop apps. Built for developers, writers, marketers, and AI practitioners.
 
-Welcome to the official wiki for the **AI Prompt Library** by [diShine Digital Agency](https://dishine.it). This is your central hub for learning everything about the tool — from installation to advanced prompting techniques.
+Welcome to the official wiki for the **AI Prompt Library** by [diShine Digital Agency](https://dishine.it). This is your central hub for learning everything about the tool,from installation to advanced prompting techniques.
 
 🇮🇹 **[Leggi in italiano](Home-IT)** &nbsp;·&nbsp; 🇫🇷 **[Lire en français](Accueil)**
 
@@ -14,12 +14,12 @@ The AI Prompt Library is a comprehensive, zero-dependency toolkit for prompt eng
 
 - **82+ production-ready prompt templates** organized across 8 categories
 - **CLI tool** (`prompt-lib`) for terminal-based prompt discovery, building, and optimization
-- **Prompt Workshop** — a browser-based interactive SPA (`viewer.html`) that works offline
+- **Prompt Workshop**: a browser-based interactive SPA (`viewer.html`) that works offline
 - **Desktop apps** for macOS (native Swift), Linux (GTK), and Windows (Edge app mode)
-- **Quality tools** — Linter (14-rule scoring), Optimizer (content-aware rewriting), Recommender (intent-based suggestions)
-- **AI Playground** — send prompts directly to GPT, Claude, or Gemini from the browser
-- **Prompt Generator** — dynamically create prompts using 5 frameworks
-- **Compose & Create** — layer system prompts + frameworks + templates, or build custom prompts with dynamic fields
+- **Quality tools**: Linter (14-rule scoring), Optimizer (content-aware rewriting), Recommender (intent-based suggestions)
+- **AI Playground**: send prompts directly to GPT, Claude, or Gemini from the browser
+- **Prompt Generator**: dynamically create prompts using 5 frameworks
+- **Compose & Create**: layer system prompts + frameworks + templates, or build custom prompts with dynamic fields
 
 **Version:** 2.4.0 &nbsp;|&nbsp; **License:** MIT &nbsp;|&nbsp; **Dependencies:** Zero (only Node.js 18+ built-in modules)
 
