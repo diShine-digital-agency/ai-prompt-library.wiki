@@ -1,4 +1,4 @@
-# 📚 AI Prompt Library — Wiki
+# 📚 AI Prompt Library: Wiki
 
 > **82+ expert-level prompt engineering templates** with CLI, browser-based Prompt Workshop, and desktop apps. Built for developers, writers, marketers, and AI practitioners.
 
@@ -25,7 +25,7 @@ The AI Prompt Library is a comprehensive, zero-dependency toolkit for prompt eng
 
 ---
 
-## Key Features at a Glance
+## Key features at a glance
 
 | Feature | CLI | Prompt Workshop | Description |
 |---------|:---:|:---------------:|-------------|
@@ -45,7 +45,7 @@ The AI Prompt Library is a comprehensive, zero-dependency toolkit for prompt eng
 
 ---
 
-## Three Ways to Use It
+## Three ways to use it
 
 ### 1. CLI (`prompt-lib`)
 A terminal-based tool for searching, building, composing, linting, and optimizing prompts. Install globally via npm or run directly from the repository.
@@ -57,14 +57,14 @@ prompt-lib lint
 ```
 
 ### 2. Prompt Workshop (`viewer.html`)
-A standalone HTML single-page application with 7 tabs — Browse, Compose, Create, Generate, Tools, Playground, and My Library. Works offline, no server needed, no Node.js required.
+A standalone HTML single-page application with 7 tabs: Browse, Compose, Create, Generate, Tools, Playground, and My Library. Works offline, no server needed, no Node.js required.
 
 ### 3. Desktop Apps
 Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK), and Windows (Edge app mode). Build from source with `./desktop/build-all.sh`.
 
 ---
 
-## Prompt Categories
+## Prompt categories
 
 | Category | Count | Description |
 |----------|:-----:|-------------|
@@ -79,7 +79,7 @@ Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 
 ---
 
-## Wiki Pages
+## Wiki pages
 
 | Page | Description |
 |------|-------------|
@@ -96,7 +96,7 @@ Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 
 ---
 
-## Quick Links
+## Quick links
 
 - 📦 **npm:** `npm install -g @dishine/prompt-library`
 - 🏠 **Repository:** [github.com/diShine-digital-agency/ai-prompt-library](https://github.com/diShine-digital-agency/ai-prompt-library)
@@ -108,7 +108,7 @@ Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 ---
 
 <p align="center">
-Built with ❤️ by <a href="https://dishine.it">diShine Digital Agency</a> — v2.4.0
+Built with ❤️ by <a href="https://dishine.it">diShine Digital Agency</a> | v2.4.0
 </p>
 
 ---
