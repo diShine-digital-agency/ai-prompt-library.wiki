@@ -1,8 +1,8 @@
-# 🧠 AI Prompt Library — Wiki
+# 🧠 AI Prompt Library: Wiki
 
-> **82+ template di prompt engineering di livello esperto** con CLI, Prompt Workshop nel browser e app desktop — progettati per sviluppatori, scrittori, professionisti del marketing e praticanti di IA.
+> **82+ template di prompt engineering di livello esperto** con CLI, Prompt Workshop nel browser e app desktop. Progettati per sviluppatori, scrittori, professionisti del marketing e praticanti di IA.
 
-Benvenuto nella wiki ufficiale della **AI Prompt Library** di [diShine Digital Agency](https://dishine.it). Questo è il tuo punto di riferimento per imparare tutto sullo strumento — dall'installazione alle tecniche avanzate di prompting.
+Benvenuto nella wiki ufficiale della **AI Prompt Library** di [diShine Digital Agency](https://dishine.it). Questo è il tuo punto di riferimento per imparare tutto sullo strumento: dall'installazione alle tecniche avanzate di prompting.
 
 ---
 
@@ -12,18 +12,18 @@ La AI Prompt Library è un toolkit completo e senza dipendenze per il prompt eng
 
 - **82+ template di prompt pronti per la produzione** organizzati in 8 categorie
 - **Strumento CLI** (`prompt-lib`) per scoprire, costruire e ottimizzare prompt dal terminale
-- **Prompt Workshop** — un'applicazione interattiva nel browser (`viewer.html`) che funziona offline
+- **Prompt Workshop**: un'applicazione interattiva nel browser (`viewer.html`) che funziona offline
 - **App desktop** per macOS (Swift nativo), Linux (GTK) e Windows (modalità app Edge)
-- **Strumenti di qualità** — Linter (punteggio con 14 regole), Optimizer (riscrittura consapevole del contenuto), Recommender (suggerimenti basati sull'intento)
-- **AI Playground** — invia prompt direttamente a GPT, Claude o Gemini dal browser
-- **Generatore di prompt** — crea prompt dinamicamente usando 5 framework
-- **Compose & Create** — combina prompt di sistema + framework + template, oppure crea prompt personalizzati con campi dinamici
+- **Strumenti di qualità**: Linter (punteggio con 14 regole), Optimizer (riscrittura consapevole del contenuto), Recommender (suggerimenti basati sull'intento)
+- **AI Playground**: invia prompt direttamente a GPT, Claude o Gemini dal browser
+- **Generatore di prompt**: crea prompt dinamicamente usando 5 framework
+- **Compose & Create**: combina prompt di sistema + framework + template, oppure crea prompt personalizzati con campi dinamici
 
 **Versione:** 2.4.0 &nbsp;|&nbsp; **Licenza:** MIT &nbsp;|&nbsp; **Dipendenze:** Zero (solo moduli integrati di Node.js 18+)
 
 ---
 
-## Funzionalità Principali
+## Funzionalità principali
 
 | Funzionalità | CLI | Prompt Workshop | Descrizione |
 |--------------|:---:|:---------------:|-------------|
@@ -43,7 +43,7 @@ La AI Prompt Library è un toolkit completo e senza dipendenze per il prompt eng
 
 ---
 
-## Tre Modi per Utilizzarlo
+## Tre modi per utilizzarlo
 
 ### 1. CLI (`prompt-lib`)
 Uno strumento da terminale per cercare, costruire, comporre, analizzare e ottimizzare prompt. Installabile globalmente tramite npm o eseguibile direttamente dal repository.
@@ -55,14 +55,14 @@ prompt-lib lint
 ```
 
 ### 2. Prompt Workshop (`viewer.html`)
-Un'applicazione HTML a pagina singola con 7 schede — Sfoglia, Compose, Create, Generate, Strumenti, Playground e La Mia Libreria. Funziona offline, senza server, senza Node.js.
+Un'applicazione HTML a pagina singola con 7 schede: Sfoglia, Compose, Create, Generate, Strumenti, Playground e La Mia Libreria. Funziona offline, senza server, senza Node.js.
 
 ### 3. App Desktop
 Applicazioni native per macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK) e Windows (modalità app Edge). Compila dal sorgente con `./desktop/build-all.sh`.
 
 ---
 
-## Categorie di Prompt
+## Categorie di prompt
 
 | Categoria | Quantità | Descrizione |
 |-----------|:--------:|-------------|
@@ -94,7 +94,7 @@ Applicazioni native per macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 
 ---
 
-## Link Rapidi
+## Link rapidi
 
 - 📦 **npm:** `npm install -g @dishine/prompt-library`
 - 🏠 **Repository:** [github.com/diShine-digital-agency/ai-prompt-library](https://github.com/diShine-digital-agency/ai-prompt-library)
@@ -106,7 +106,7 @@ Applicazioni native per macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 ---
 
 <p align="center">
-Realizzato con ❤️ da <a href="https://dishine.it">diShine Digital Agency</a> — v2.4.0
+Realizzato con ❤️ da <a href="https://dishine.it">diShine Digital Agency</a> | v2.4.0
 </p>
 
 ---
