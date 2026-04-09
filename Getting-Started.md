@@ -4,7 +4,7 @@
 
 ---
 
-## System Requirements
+## System requirements
 
 | Requirement | Details |
 |-------------|---------|
@@ -17,7 +17,7 @@
 
 ---
 
-## Installation Options
+## Installation options
 
 ### Option 1: Clone and Run (No Install Needed)
 
@@ -31,7 +31,7 @@ node bin/prompt-lib.js --help
 
 That's it. No `npm install`, no dependencies, nothing to set up.
 
-### Option 2: Install Globally via npm
+### Option 2: install globally via npm
 
 Install once and use the `prompt-lib` command from anywhere:
 
@@ -42,7 +42,7 @@ prompt-lib --help
 
 This registers the `prompt-lib` command system-wide.
 
-### Option 3: Link for Development
+### Option 3: link for development
 
 If you cloned the repo and want the `prompt-lib` command available globally while you work on the code:
 
@@ -52,11 +52,11 @@ npm link
 prompt-lib --help
 ```
 
-Changes to source files take effect immediately — no rebuild needed.
+Changes to source files take effect immediately, no rebuild needed.
 
-### Option 4: Browser Only (No Node.js Needed)
+### Option 4: Browser only (No Node.js Needed)
 
-Just open `viewer.html` in any browser. That's the **Prompt Workshop** — a standalone file with everything built in:
+Just open `viewer.html` in any browser. That's the **Prompt Workshop**, a standalone file with everything built in:
 
 - No server required
 - No internet required
@@ -65,7 +65,7 @@ Just open `viewer.html` in any browser. That's the **Prompt Workshop** — a sta
 
 Simply double-click `viewer.html` or drag it into your browser.
 
-### Option 5: Desktop App (Build from Source)
+### Option 5: Desktop App (build from source)
 
 Build native desktop apps for macOS, Linux, or Windows:
 
@@ -86,7 +86,7 @@ Output goes to `dist/`. See the [Desktop Apps](Desktop-Apps) page for platform-s
 
 ---
 
-## First Commands to Try
+## First commands to try
 
 Once installed, try these commands to explore the library:
 
@@ -120,7 +120,7 @@ The Prompt Workshop is a browser-based visual tool with 7 tabs. Open it from the
 prompt-lib viewer
 ```
 
-Or open `viewer.html` directly in any browser — no server needed.
+Or open `viewer.html` directly in any browser, no server needed.
 
 The Workshop provides everything the CLI does, plus:
 - Visual search and filtering
@@ -131,9 +131,9 @@ The Workshop provides everything the CLI does, plus:
 
 ---
 
-## Quick Tutorial: Finding and Using a Prompt
+## Quick tutorial: finding and using a prompt
 
-### Step 1: Find a Prompt
+### Step 1: find a prompt
 
 ```bash
 prompt-lib search "code review"
@@ -153,7 +153,7 @@ Search results for "code review" (3 found)
     tags: refactoring, review, patterns
 ```
 
-### Step 2: View the Full Prompt
+### Step 2: view the full prompt
 
 ```bash
 prompt-lib show code-review
@@ -161,7 +161,7 @@ prompt-lib show code-review
 
 This displays the complete prompt content including the template, tips, and examples.
 
-### Step 3: Build It Interactively
+### Step 3: build it interactively
 
 ```bash
 prompt-lib use code-review
@@ -170,7 +170,7 @@ prompt-lib use code-review
 The CLI detects `{{placeholders}}` in the template and asks you to fill each one:
 
 ```
-Building prompt: Code Review Checklist
+Building prompt: code review checklist
 3 field(s) to fill in
 
   programming language: Python
@@ -178,24 +178,24 @@ Building prompt: Code Review Checklist
   focus area: security and error handling
 ```
 
-The filled prompt is automatically copied to your clipboard — ready to paste into any AI model.
+The filled prompt is automatically copied to your clipboard, ready to paste into any AI model.
 
-### Step 4: Compose a Multi-Layer Prompt
+### Step 4: compose a multi-layer prompt
 
 ```bash
 prompt-lib compose
 ```
 
 This lets you combine:
-1. **System prompt** (persona and rules) — e.g., "Coding Assistant"
-2. **Framework** (reasoning technique) — e.g., "Chain-of-Thought"
-3. **Task template** (domain-specific) — e.g., "Code Review"
+1. **System prompt** (persona and rules) e.g., "Coding Assistant"
+2. **Framework** (reasoning technique) e.g., "Chain-of-Thought"
+3. **Task template** (domain-specific) e.g., "Code Review"
 
 The result is a powerful layered prompt that outperforms any single template.
 
 ---
 
-## What's Next?
+## What's next?
 
 | Want to... | Go to... |
 |-----------|----------|
