@@ -1,8 +1,10 @@
-# 🧠 AI Prompt Library: Wiki
+# 🧠 AI Prompt Library — Wiki
 
-> **82+ templates de prompt engineering de niveau expert** avec CLI, Prompt Workshop interactif dans le navigateur, et applications de bureau. Conçus pour les développeurs, rédacteurs, marketeurs et praticiens de l'IA.
+> 🌐 **Nouveau domicile exclusif — [prompt.dishine.it](https://prompt.dishine.it/)** &nbsp;·&nbsp; le Prompt Workshop vit désormais **uniquement sur le web**, avec **Live [Battle & Classement](https://prompt.dishine.it/wiki/leaderboard)**, **[comptes et chat privés](https://prompt.dishine.it/wiki/accounts-and-chat)**, **chat IA avec fichiers et mémoire** et bien plus de modèles. La **CLI**, les **applications de bureau** et **`viewer.html`** décrites dans ce wiki sont **figées à la v2.4.0 et ne sont plus maintenues** — les templates Markdown dans [`prompts/`](https://github.com/diShine-digital-agency/ai-prompt-library/tree/main/prompts) restent acceptés via pull request et sont consommés directement par le site.
 
-Bienvenue sur le wiki officiel de l'**AI Prompt Library** par [diShine Digital Agency](https://dishine.it). C'est votre point central pour tout apprendre sur l'outil, de l'installation aux techniques avancées de prompting.
+> **82+ templates de prompt engineering de niveau expert**. À l'origine livrés sous forme de CLI, Prompt Workshop dans le navigateur et applications de bureau — désormais servis par le web sur [prompt.dishine.it](https://prompt.dishine.it/).
+
+Bienvenue sur le wiki officiel de l'**AI Prompt Library** par [diShine Digital Agency](https://dishine.it). C'est votre point central pour tout apprendre sur l'outil — du site actuel aux surfaces locales historiques.
 
 ---
 
@@ -12,12 +14,12 @@ L'AI Prompt Library est une boîte à outils complète et sans dépendances pour
 
 - **82+ templates de prompts prêts pour la production** organisés en 8 catégories
 - **Outil CLI** (`prompt-lib`) pour la découverte, la construction et l'optimisation de prompts depuis le terminal
-- **Prompt Workshop**: une application monopage interactive dans le navigateur (`viewer.html`) fonctionnant hors ligne
+- **Prompt Workshop** — une application monopage interactive dans le navigateur (`viewer.html`) fonctionnant hors ligne
 - **Applications de bureau** pour macOS (Swift natif), Linux (GTK) et Windows (mode application Edge)
-- **Outils qualité** : Linter (notation sur 14 règles), Optimiseur (réécriture contextuelle), Recommandeur (suggestions basées sur l'intention)
-- **AI Playground** : envoyez des prompts directement à GPT, Claude ou Gemini depuis le navigateur
-- **Générateur de prompts** : créez dynamiquement des prompts via 5 frameworks
-- **Composer et Créer** : combinez invites système + frameworks + templates, ou construisez des prompts personnalisés avec des champs dynamiques
+- **Outils qualité** — Linter (notation sur 14 règles), Optimiseur (réécriture contextuelle), Recommandeur (suggestions basées sur l'intention)
+- **AI Playground** — envoyez des prompts directement à GPT, Claude ou Gemini depuis le navigateur
+- **Générateur de prompts** — créez dynamiquement des prompts via 5 frameworks
+- **Composer et Créer** — combinez invites système + frameworks + templates, ou construisez des prompts personnalisés avec des champs dynamiques
 
 **Version :** 2.4.0 &nbsp;|&nbsp; **Licence :** MIT &nbsp;|&nbsp; **Dépendances :** Zéro (uniquement les modules natifs de Node.js 18+)
 
@@ -55,7 +57,7 @@ prompt-lib lint
 ```
 
 ### 2. Prompt Workshop (`viewer.html`)
-Une application monopage HTML autonome avec 7 onglets : Parcourir, Composer, Créer, Générer, Outils, Playground et Ma bibliothèque. Fonctionne hors ligne, sans serveur, sans Node.js.
+Une application monopage HTML autonome avec 7 onglets — Parcourir, Composer, Créer, Générer, Outils, Playground et Ma bibliothèque. Fonctionne hors ligne, sans serveur, sans Node.js.
 
 ### 3. Applications de bureau
 Applications natives pour macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK) et Windows (mode application Edge). Compilez depuis les sources avec `./desktop/build-all.sh`.
@@ -106,7 +108,7 @@ Applications natives pour macOS (Swift + WebKit), Linux (Python + GTK + WebKitGT
 ---
 
 <p align="center">
-Conçu avec ❤️ par <a href="https://dishine.it">diShine Digital Agency</a> | v2.4.0
+Conçu avec ❤️ par <a href="https://dishine.it">diShine Digital Agency</a> — v2.4.0
 </p>
 
 ---

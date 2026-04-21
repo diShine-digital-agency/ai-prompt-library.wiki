@@ -4,20 +4,20 @@
 
 ---
 
-## System requirements
+## System Requirements
 
 | Requirement | Details |
 |-------------|---------|
 | **Node.js** | 18 or later (for CLI and desktop builds) |
-| **npm dependencies** | **None**: zero external packages |
+| **npm dependencies** | **None** — zero external packages |
 | **Browser** | Any modern browser (for Prompt Workshop) |
 | **Disk space** | ~2 MB (the entire library) |
 
-> **Don't have Node.js?** Download it from [nodejs.org](https://nodejs.org/), grab the LTS version. Or skip Node entirely and use the [browser-only option](#option-4-browser-only-no-nodejs-needed).
+> **Don't have Node.js?** Download it from [nodejs.org](https://nodejs.org/) — grab the LTS version. Or skip Node entirely and use the [browser-only option](#option-4-browser-only-no-nodejs-needed).
 
 ---
 
-## Installation options
+## Installation Options
 
 ### Option 1: Clone and Run (No Install Needed)
 
@@ -31,7 +31,7 @@ node bin/prompt-lib.js --help
 
 That's it. No `npm install`, no dependencies, nothing to set up.
 
-### Option 2: install globally via npm
+### Option 2: Install Globally via npm
 
 Install once and use the `prompt-lib` command from anywhere:
 
@@ -42,7 +42,7 @@ prompt-lib --help
 
 This registers the `prompt-lib` command system-wide.
 
-### Option 3: link for development
+### Option 3: Link for Development
 
 If you cloned the repo and want the `prompt-lib` command available globally while you work on the code:
 
@@ -52,11 +52,11 @@ npm link
 prompt-lib --help
 ```
 
-Changes to source files take effect immediately, no rebuild needed.
+Changes to source files take effect immediately — no rebuild needed.
 
-### Option 4: Browser only (No Node.js Needed)
+### Option 4: Browser Only (No Node.js Needed)
 
-Just open `viewer.html` in any browser. That's the **Prompt Workshop**, a standalone file with everything built in:
+Just open `viewer.html` in any browser. That's the **Prompt Workshop** — a standalone file with everything built in:
 
 - No server required
 - No internet required
@@ -65,7 +65,7 @@ Just open `viewer.html` in any browser. That's the **Prompt Workshop**, a standa
 
 Simply double-click `viewer.html` or drag it into your browser.
 
-### Option 5: Desktop App (build from source)
+### Option 5: Desktop App (Build from Source)
 
 Build native desktop apps for macOS, Linux, or Windows:
 
@@ -86,7 +86,7 @@ Output goes to `dist/`. See the [Desktop Apps](Desktop-Apps) page for platform-s
 
 ---
 
-## First commands to try
+## First Commands to Try
 
 Once installed, try these commands to explore the library:
 
@@ -120,7 +120,7 @@ The Prompt Workshop is a browser-based visual tool with 7 tabs. Open it from the
 prompt-lib viewer
 ```
 
-Or open `viewer.html` directly in any browser, no server needed.
+Or open `viewer.html` directly in any browser — no server needed.
 
 The Workshop provides everything the CLI does, plus:
 - Visual search and filtering
@@ -131,9 +131,9 @@ The Workshop provides everything the CLI does, plus:
 
 ---
 
-## Quick tutorial: finding and using a prompt
+## Quick Tutorial: Finding and Using a Prompt
 
-### Step 1: find a prompt
+### Step 1: Find a Prompt
 
 ```bash
 prompt-lib search "code review"
@@ -153,7 +153,7 @@ Search results for "code review" (3 found)
     tags: refactoring, review, patterns
 ```
 
-### Step 2: view the full prompt
+### Step 2: View the Full Prompt
 
 ```bash
 prompt-lib show code-review
@@ -161,7 +161,7 @@ prompt-lib show code-review
 
 This displays the complete prompt content including the template, tips, and examples.
 
-### Step 3: build it interactively
+### Step 3: Build It Interactively
 
 ```bash
 prompt-lib use code-review
@@ -170,7 +170,7 @@ prompt-lib use code-review
 The CLI detects `{{placeholders}}` in the template and asks you to fill each one:
 
 ```
-Building prompt: code review checklist
+Building prompt: Code Review Checklist
 3 field(s) to fill in
 
   programming language: Python
@@ -178,24 +178,24 @@ Building prompt: code review checklist
   focus area: security and error handling
 ```
 
-The filled prompt is automatically copied to your clipboard, ready to paste into any AI model.
+The filled prompt is automatically copied to your clipboard — ready to paste into any AI model.
 
-### Step 4: compose a multi-layer prompt
+### Step 4: Compose a Multi-Layer Prompt
 
 ```bash
 prompt-lib compose
 ```
 
 This lets you combine:
-1. **System prompt** (persona and rules) e.g., "Coding Assistant"
-2. **Framework** (reasoning technique) e.g., "Chain-of-Thought"
-3. **Task template** (domain-specific) e.g., "Code Review"
+1. **System prompt** (persona and rules) — e.g., "Coding Assistant"
+2. **Framework** (reasoning technique) — e.g., "Chain-of-Thought"
+3. **Task template** (domain-specific) — e.g., "Code Review"
 
 The result is a powerful layered prompt that outperforms any single template.
 
 ---
 
-## What's next?
+## What's Next?
 
 | Want to... | Go to... |
 |-----------|----------|

@@ -1,8 +1,10 @@
-# 📚 AI Prompt Library: Wiki
+# 📚 AI Prompt Library — Wiki
 
-> **82+ expert-level prompt engineering templates** with CLI, browser-based Prompt Workshop, and desktop apps. Built for developers, writers, marketers, and AI practitioners.
+> 🌐 **New exclusive home — [prompt.dishine.it](https://prompt.dishine.it/)** &nbsp;·&nbsp; the Prompt Workshop now lives exclusively on the web, with a **Live [Battle & Leaderboard](https://prompt.dishine.it/wiki/leaderboard)**, **[private accounts & chat](https://prompt.dishine.it/wiki/accounts-and-chat)**, **AI chat with files & memory**, and many more models. The **CLI**, **Desktop apps**, and **`viewer.html`** described in this wiki are **frozen at v2.4.0 and no longer maintained** — the Markdown templates under [`prompts/`](https://github.com/diShine-digital-agency/ai-prompt-library/tree/main/prompts) are still accepted via pull request and are consumed directly by the website.
 
-Welcome to the official wiki for the **AI Prompt Library** by [diShine Digital Agency](https://dishine.it). This is your central hub for learning everything about the tool,from installation to advanced prompting techniques.
+> **82+ expert-level prompt engineering templates**. Originally shipped as a CLI, browser-based Prompt Workshop, and desktop apps — now delivered through the web at [prompt.dishine.it](https://prompt.dishine.it/).
+
+Welcome to the official wiki for the **AI Prompt Library** by [diShine Digital Agency](https://dishine.it). This is your central hub for learning everything about the tool — from the current website to the legacy local surfaces.
 
 🇮🇹 **[Leggi in italiano](Home-IT)** &nbsp;·&nbsp; 🇫🇷 **[Lire en français](Accueil)**
 
@@ -14,18 +16,18 @@ The AI Prompt Library is a comprehensive, zero-dependency toolkit for prompt eng
 
 - **82+ production-ready prompt templates** organized across 8 categories
 - **CLI tool** (`prompt-lib`) for terminal-based prompt discovery, building, and optimization
-- **Prompt Workshop**: a browser-based interactive SPA (`viewer.html`) that works offline
+- **Prompt Workshop** — a browser-based interactive SPA (`viewer.html`) that works offline
 - **Desktop apps** for macOS (native Swift), Linux (GTK), and Windows (Edge app mode)
-- **Quality tools**: Linter (14-rule scoring), Optimizer (content-aware rewriting), Recommender (intent-based suggestions)
-- **AI Playground**: send prompts directly to GPT, Claude, or Gemini from the browser
-- **Prompt Generator**: dynamically create prompts using 5 frameworks
-- **Compose & Create**: layer system prompts + frameworks + templates, or build custom prompts with dynamic fields
+- **Quality tools** — Linter (14-rule scoring), Optimizer (content-aware rewriting), Recommender (intent-based suggestions)
+- **AI Playground** — send prompts directly to GPT, Claude, or Gemini from the browser
+- **Prompt Generator** — dynamically create prompts using 5 frameworks
+- **Compose & Create** — layer system prompts + frameworks + templates, or build custom prompts with dynamic fields
 
 **Version:** 2.4.0 &nbsp;|&nbsp; **License:** MIT &nbsp;|&nbsp; **Dependencies:** Zero (only Node.js 18+ built-in modules)
 
 ---
 
-## Key features at a glance
+## Key Features at a Glance
 
 | Feature | CLI | Prompt Workshop | Description |
 |---------|:---:|:---------------:|-------------|
@@ -45,7 +47,7 @@ The AI Prompt Library is a comprehensive, zero-dependency toolkit for prompt eng
 
 ---
 
-## Three ways to use it
+## Three Ways to Use It
 
 ### 1. CLI (`prompt-lib`)
 A terminal-based tool for searching, building, composing, linting, and optimizing prompts. Install globally via npm or run directly from the repository.
@@ -57,14 +59,14 @@ prompt-lib lint
 ```
 
 ### 2. Prompt Workshop (`viewer.html`)
-A standalone HTML single-page application with 7 tabs: Browse, Compose, Create, Generate, Tools, Playground, and My Library. Works offline, no server needed, no Node.js required.
+A standalone HTML single-page application with 7 tabs — Browse, Compose, Create, Generate, Tools, Playground, and My Library. Works offline, no server needed, no Node.js required.
 
 ### 3. Desktop Apps
 Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK), and Windows (Edge app mode). Build from source with `./desktop/build-all.sh`.
 
 ---
 
-## Prompt categories
+## Prompt Categories
 
 | Category | Count | Description |
 |----------|:-----:|-------------|
@@ -79,7 +81,7 @@ Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 
 ---
 
-## Wiki pages
+## Wiki Pages
 
 | Page | Description |
 |------|-------------|
@@ -96,7 +98,7 @@ Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 
 ---
 
-## Quick links
+## Quick Links
 
 - 📦 **npm:** `npm install -g @dishine/prompt-library`
 - 🏠 **Repository:** [github.com/diShine-digital-agency/ai-prompt-library](https://github.com/diShine-digital-agency/ai-prompt-library)
@@ -108,7 +110,7 @@ Native applications for macOS (Swift + WebKit), Linux (Python + GTK + WebKitGTK)
 ---
 
 <p align="center">
-Built with ❤️ by <a href="https://dishine.it">diShine Digital Agency</a> | v2.4.0
+Built with ❤️ by <a href="https://dishine.it">diShine Digital Agency</a> — v2.4.0
 </p>
 
 ---
